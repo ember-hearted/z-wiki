@@ -103,7 +103,7 @@ export function tierTargets(tier: ReleaseTier, _curr: Versions): string {
 
 function main(): void {
   const repoRoot = fileURLToPath(new URL('..', import.meta.url))
-  const repo = 'ember-hearted/z-wiki'
+  const repo = 'eh-open/z-wiki'
 
   const curr = computeCurrentVersions(repoRoot)
   const prev = fetchPrevious(repo, repoRoot)

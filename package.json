@@ -3,7 +3,7 @@
   "version": "0.5.1",
   "private": true,
   "type": "module",
-  "repository": "ember-hearted/z-wiki",
+  "repository": "eh-open/z-wiki",
   "workspaces": [
     "server",
     "web",

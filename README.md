@@ -9,10 +9,10 @@ z-wiki 把它们编译成统一的 markdown 知识库,agent 替你读、写、�
 零散的文档长成一座能翻阅、能追问的书架。数据在本机,本地优先。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/ember-hearted/z-wiki)](https://github.com/ember-hearted/z-wiki/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-lightgrey)](https://github.com/ember-hearted/z-wiki/releases)
+[![Release](https://img.shields.io/github/v/release/eh-open/z-wiki)](https://github.com/eh-open/z-wiki/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-lightgrey)](https://github.com/eh-open/z-wiki/releases)
 
-[项目介绍页](https://ember-hearted.github.io/z-wiki/) · [下载 Release](https://github.com/ember-hearted/z-wiki/releases) · [问题反馈](https://github.com/ember-hearted/z-wiki/issues)
+[项目介绍页](https://eh-open.github.io/z-wiki/) · [下载 Release](https://github.com/eh-open/z-wiki/releases) · [问题反馈](https://github.com/eh-open/z-wiki/issues)
 
 ![z-wiki 首页](docs/img/z-wiki-home.png)
 
@@ -32,7 +32,7 @@ z-wiki 把它们编译成统一的 markdown 知识库,agent 替你读、写、�
 
 ## 安装
 
-从 [Releases](https://github.com/ember-hearted/z-wiki/releases) 拿对应平台的包:
+从 [Releases](https://github.com/eh-open/z-wiki/releases) 拿对应平台的包:
 
 | 平台 | 包 | 用法 |
 |---|---|---|
