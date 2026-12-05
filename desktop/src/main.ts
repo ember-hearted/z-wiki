@@ -47,7 +47,7 @@ const MIN_WINDOW_HEIGHT = 675
 // URL,`releases/latest/download/<asset>` 恒指向最新 release 的同名资产)。ZWIKI_UPDATE_FEED
 // 可覆盖(自托管/测试)。仓库全名硬编码:z-wiki 只有这一个发布源。
 const DEFAULT_UPDATE_FEED =
-  'https://github.com/ember-hearted/z-wiki/releases/latest/download/latest.json'
+  'https://github.com/eh-open/z-wiki/releases/latest/download/latest.json'
 
 let interaction: Awaited<ReturnType<typeof createServer>> | null = null
 let mainWindow: BrowserWindow | null = null

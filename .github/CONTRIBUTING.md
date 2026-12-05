@@ -10,7 +10,7 @@
 
 ### 报告 Bug
 
-1. 先搜索 [已有 Issues](https://github.com/ember-hearted/z-wiki/issues) 确认是否已有人报告。
+1. 先搜索 [已有 Issues](https://github.com/eh-open/z-wiki/issues) 确认是否已有人报告。
 2. 如果没有，创建新 Issue，使用 **Bug Report** 模板。
 3. 提供复现步骤、预期行为、实际行为和运行环境（OS / 版本）。
 
@@ -67,7 +67,7 @@
 ### 起步
 
 ```bash
-git clone https://github.com/ember-hearted/z-wiki.git
+git clone https://github.com/eh-open/z-wiki.git
 cd z-wiki
 npm install --ignore-scripts
 cp config.example.json config.json

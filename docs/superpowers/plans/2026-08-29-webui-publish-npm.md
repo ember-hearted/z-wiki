@@ -15,7 +15,7 @@
 - 不独立分支,main 上共存;`desktop/` 保留为一种打包前端,server/web 是单一真相源。
 - 聚合包只含 `server` + `web`(产物),**不含** `desktop/`、**不含** `kb/`(但**带 `kb_example/`** 供首跑初始化,它是结构与内容都小的纯样板)。
 - 公开包免费,npm public registry;用户自备 node≥20,包**不带** node runtime。
-- 包名 `@ember-hearted/z-wiki`,带 scope;`license: MIT`;`repository: github.com/ember-hearted/z-wiki`。
+- 包名 `@ember-hearted/z-wiki`,带 scope;`license: MIT`;`repository: github.com/eh-open/z-wiki`。
 - 只绑 `127.0.0.1`(HOST 缺省);`PORT` 缺省 3000;`ZWIKI_OPEN_BROWSER` 缺省开浏览器。
 - **首跑引导**:dataRoot 下缺 `kb/` 且包内带 `kb_example/` 时,自动 `cpSync` 初始化(否则沿用 `agentHost.ts` 对缺失 `kb/` 的报错)。
 - 数据真相源 `config.json`,落 dataRoot(经 `dataRootFor`;缺省=项目根,桌面版 UserDataDir 探测在 `ZWIKI_HOME` 之后)。**发布包 README 建议用户显式设 `ZWIKI_HOME`**。
@@ -236,7 +236,7 @@ git commit --no-verify -m "refactor(server): 导出 startServer 并加首跑 kb/
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ember-hearted/z-wiki.git"
+    "url": "git+https://github.com/eh-open/z-wiki.git"
   },
   "author": "Ember-Hearted",
   "publishConfig": {

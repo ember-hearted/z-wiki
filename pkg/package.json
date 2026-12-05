@@ -22,7 +22,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ember-hearted/z-wiki.git"
+    "url": "git+https://github.com/eh-open/z-wiki.git"
   },
   "author": "Ember-Hearted",
   "publishConfig": {
